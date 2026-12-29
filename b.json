@@ -1,0 +1,26 @@
+{
+ "version": "0.7.0",
+ "code": 8,
+ "min": 0,
+ "url": "https://github.com/aquaadir141-code/Glidaloo-updates/releases/download/v0.7.0/Glidaloo-0.7.0-b.bin",
+ "size": 551504,
+ "sha256": "5e76821a3a038a931fe63abfdef51026ce73b76659792f9b3a72adc571ec3aa6",
+ "notes": {
+  "he": [
+   "גביע חדש על המסלול: גדלים למשך 10 שניות, עם מגן ומגנט",
+   "מגן ומגנט כבר לא נמכרים. אם חיכה לך מגן, קיבלת עליו מטבעות"
+  ],
+  "en": [
+   "A new trophy on the trail: grow for 10 seconds, with a shield and a magnet",
+   "The shield and magnet are no longer sold. If you had a shield waiting, you got coins for it"
+  ],
+  "ar": [
+   "كأس جديدة على الطريق: تكبر الشخصية لمدة 10 ثوانٍ مع درع ومغناطيس",
+   "لم يعد الدرع والمغناطيس للبيع. إذا كان لديك درع لم تستخدمه، فقد حصلت على عملات بدلًا منه"
+  ],
+  "ru": [
+   "Новый кубок на трассе: герой растёт на 10 секунд, со щитом и магнитом",
+   "Щит и магнит больше не продаются. Если у тебя оставался щит, вместо него ты получишь монеты"
+  ]
+ }
+}
