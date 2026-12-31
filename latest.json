@@ -1,26 +1,30 @@
 {
- "version": "0.7.1",
- "code": 9,
+ "version": "0.8.0",
+ "code": 10,
  "min": 0,
- "url": "https://github.com/aquaadir141-code/Glidaloo-updates/releases/download/v0.7.1/Glidaloo-0.7.1.apk",
- "size": 551401,
- "sha256": "4638cc30d3914cf68a4f02af1a180682124326b1d5410867ecd89ddaed3d4505",
+ "url": "https://github.com/aquaadir141-code/Glidaloo-updates/releases/download/v0.8.0/Glidaloo-0.8.0.apk",
+ "size": 567992,
+ "sha256": "5e2eae1e6dccaa7f422310766914a3c6b24e3e07af38b1c3bdee3fc38f0270a8",
  "notes": {
   "he": [
-   "שלוש תלבושות חדשות לג'ירפה בדוכן: קפוצ'ון, נוודת הסערה ואגדה מוזהבת",
-   "קונים אותן במטבעות אחרי שלב 1. למדוד אפשר כבר עכשיו"
+   "הדרך של היום: כל יום מסלול אחר, דרך שלושה עולמות, עם ציוד זנב הדרקון. נפתחת אחרי הגלישה הראשונה בשלב 2",
+   "לכל מדבקה יש עכשיו גם צד שני, עם משימה ותפר זהב",
+   "הדוכן קיבל מראה חדש, עם מדפים מבד"
   ],
   "en": [
-   "Three new outfits for the giraffe in the stall: Hoodie, Nomad and Legend",
-   "Buy them with coins after stage 1. You can try them on right away"
+   "Trail of the day: a different trail every day, through three worlds, with dragon tail gear. It opens after your first glide in stage 2",
+   "Every sticker now has another side, with a task and a gold stitch",
+   "The stall has a new look, with cloth shelves"
   ],
   "ar": [
-   "ثلاثة أزياء جديدة للزرافة في الدكّان: هودي ورحّالة العاصفة والأسطورة",
-   "تُشترى بالعملات بعد المرحلة 1، ويمكنك تجربتها الآن"
+   "درب اليوم: درب مختلف كل يوم عبر ثلاثة عوالم، مع عتاد ذيل التنين. يُفتح بعد أول تزلج في المرحلة 2",
+   "أصبح لكل ملصق وجه آخر، فيه مهمة وغرزة ذهبية",
+   "حصل الدكّان على مظهر جديد برفوف من القماش"
   ],
   "ru": [
-   "Три новых наряда для жирафа в лавке: худи, кочевница и легенда",
-   "Их можно купить за монеты после этапа 1, а примерить уже сейчас"
+   "Тропа дня: каждый день новая трасса через три мира, со снаряжением «Хвост дракона». Открывается после первого заезда на этапе 2",
+   "У каждой наклейки теперь есть обратная сторона: задание и золотой шов",
+   "У лавки новый вид, с полками из ткани"
   ]
  }
 }
