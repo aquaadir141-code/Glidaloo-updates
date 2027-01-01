@@ -1,0 +1,22 @@
+{
+ "version": "0.6",
+ "code": 6,
+ "min": 0,
+ "url": "https://github.com/aquaadir141-code/Glidaloo-updates/releases/download/trial-6/Glidaloo-trial-6.bin",
+ "size": 54538738,
+ "sha256": "c9e46685a327631ea4cdcc18756d7e00cdfb9fde33d5e538339291875d503e92",
+ "notes": {
+  "he": [
+   "מעכשיו המשחק מתעדכן מבפנים, בלי להוריד קובץ לבד"
+  ],
+  "en": [
+   "The game now updates from the inside, no file to fetch yourself"
+  ],
+  "ar": [
+   "تتحدّث اللعبة الآن من داخلها، دون تنزيل ملف بنفسك"
+  ],
+  "ru": [
+   "Игра теперь обновляется сама, файл искать не нужно"
+  ]
+ }
+}
