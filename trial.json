@@ -1,30 +1,30 @@
 {
- "version": "0.9",
- "code": 9,
+ "version": "0.10",
+ "code": 10,
  "min": 0,
- "url": "https://github.com/aquaadir141-code/Glidaloo-updates/releases/download/trial-9/Glidaloo-trial-9.bin",
- "size": 125301606,
- "sha256": "ba58ca6a01cc2e1331edeb0afa7b17a90963d4d816dcff0b5f49943bda298034",
+ "url": "https://github.com/aquaadir141-code/Glidaloo-updates/releases/download/trial-10/Glidaloo-trial-10.bin",
+ "size": 125286562,
+ "sha256": "3f5c8e83f2ea0765e3b60d133f6d90f17a3a4f78083e8b59296005e6f48c238e",
  "notes": {
   "he": [
-   "מסלולים הוגנים יותר, עם מקום סביב כל מכשול",
-   "צבעים חדשים לקניון, לפסגה ולעיר",
-   "רקעי הארון צובעים גם את ההרים והחול"
+   "להבה לכל מנוע בטורבו הכפול",
+   "הארון מסודר בשלושה טורים בכל גודל מסך",
+   "משימות ההתחמקות הותאמו למסלולים החדשים"
   ],
   "en": [
-   "Fairer trails, with room around every obstacle",
-   "New colours for the canyon, the peak and the city",
-   "Closet skies now colour the sand and mountains too"
+   "A flame for each engine of the double turbo",
+   "The closet keeps three columns on every screen",
+   "Dodging goals now fit the new trails"
   ],
   "ar": [
-   "مسارات أكثر إنصافًا، مع مساحة حول كل عائق",
-   "ألوان جديدة للوادي والقمة والمدينة",
-   "سماء الخزانة تلوّن الآن الرمال والجبال أيضًا"
+   "لهب لكل محرّك في التوربو المزدوج",
+   "الخزانة بثلاثة أعمدة على كل شاشة",
+   "أهداف المراوغة تناسب الآن المسارات الجديدة"
   ],
   "ru": [
-   "Трассы честнее: вокруг каждого препятствия есть место",
-   "Новые цвета каньона, вершины и города",
-   "Небо из гардероба теперь красит песок и горы"
+   "У двойного турбо пламя у каждого двигателя",
+   "В гардеробе три колонки на любом экране",
+   "Цели на уклонение подогнаны под новые трассы"
   ]
  }
 }
