@@ -1,22 +1,22 @@
 {
- "version": "0.8.1",
- "code": 11,
+ "version": "0.8.2",
+ "code": 12,
  "min": 0,
- "url": "https://github.com/aquaadir141-code/Glidaloo-updates/releases/download/v0.8.1/Glidaloo-0.8.1-b.bin",
- "size": 576355,
- "sha256": "0b25a7a8dccbf509f7348f8a1854ad99932e1eff47e164fd9409f1b4dc0cf6b7",
+ "url": "https://github.com/aquaadir141-code/Glidaloo-updates/releases/download/v0.8.2/Glidaloo-0.8.2-b.bin",
+ "size": 576354,
+ "sha256": "9208413cb163e9d8322580c2e58aef901034b206786b59dfa21ae8411df40a1f",
  "notes": {
   "he": [
-   "בטלפונים איטיים התנועה חלקה יותר: המשחק מתאים את התמונה לטלפון טוב יותר"
+   "הניצוצות שעפים כשאוספים מטבע קטנים ובהירים, ולא מתבלבלים יותר עם מטבעות"
   ],
   "en": [
-   "Smoother on slower phones: the game now fits its picture to the phone better"
+   "The sparks from a coin are small and light now, so they no longer look like coins"
   ],
   "ar": [
-   "حركة أكثر سلاسة على الهواتف البطيئة: أصبحت اللعبة تلائم الصورة للهاتف بشكل أفضل"
+   "أصبحت الشرارات التي تتطاير عند جمع عملة صغيرة وفاتحة، فلا تختلط بالعملات"
   ],
   "ru": [
-   "На медленных телефонах игра идёт плавнее: картинка теперь лучше подстраивается под телефон"
+   "Искры от собранной монеты теперь маленькие и светлые, и их не спутать с монетами"
   ]
  }
 }
