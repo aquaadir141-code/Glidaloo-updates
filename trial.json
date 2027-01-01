@@ -1,22 +1,30 @@
 {
- "version": "0.6",
- "code": 6,
+ "version": "0.7",
+ "code": 7,
  "min": 0,
- "url": "https://github.com/aquaadir141-code/Glidaloo-updates/releases/download/trial-6/Glidaloo-trial-6.bin",
- "size": 54538738,
- "sha256": "c9e46685a327631ea4cdcc18756d7e00cdfb9fde33d5e538339291875d503e92",
+ "url": "https://github.com/aquaadir141-code/Glidaloo-updates/releases/download/trial-7/Glidaloo-trial-7.bin",
+ "size": 116565042,
+ "sha256": "9ac729d1ef335eecf1b263934e2872fb199c81a7f7f71c95cb7678e7028c2ca0",
  "notes": {
   "he": [
-   "מעכשיו המשחק מתעדכן מבפנים, בלי להוריד קובץ לבד"
+   "מסך ראשי עם שלושת השדרוגים והטורבו",
+   "כל חמשת העולמות: דיונות, קניון, פסגה, עיר ועיר בערב",
+   "ההתקדמות, המטבעות והשיאים נשמרים"
   ],
   "en": [
-   "The game now updates from the inside, no file to fetch yourself"
+   "A main screen with the three upgrades and the turbo",
+   "All five worlds: dunes, canyon, peak, city and evening city",
+   "Your progress, coins and records are kept"
   ],
   "ar": [
-   "تتحدّث اللعبة الآن من داخلها، دون تنزيل ملف بنفسك"
+   "شاشة رئيسية مع الترقيات الثلاث والتوربو",
+   "العوالم الخمسة كلها: الكثبان والوادي والقمة والمدينة والمدينة مساءً",
+   "يُحفظ تقدّمك وعملاتك وأرقامك القياسية"
   ],
   "ru": [
-   "Игра теперь обновляется сама, файл искать не нужно"
+   "Главный экран с тремя улучшениями и турбо",
+   "Все пять миров: дюны, каньон, вершина, город и вечерний город",
+   "Прогресс, монеты и рекорды сохраняются"
   ]
  }
 }
