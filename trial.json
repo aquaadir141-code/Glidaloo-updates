@@ -1,30 +1,30 @@
 {
- "version": "0.8",
- "code": 8,
+ "version": "0.9",
+ "code": 9,
  "min": 0,
- "url": "https://github.com/aquaadir141-code/Glidaloo-updates/releases/download/trial-8/Glidaloo-trial-8.bin",
- "size": 125270654,
- "sha256": "ce752e95e629e7435f9b7acb8d1c7f2f82cdeaf5a9a370d32dfb57082c075089",
+ "url": "https://github.com/aquaadir141-code/Glidaloo-updates/releases/download/trial-9/Glidaloo-trial-9.bin",
+ "size": 125301606,
+ "sha256": "ba58ca6a01cc2e1331edeb0afa7b17a90963d4d816dcff0b5f49943bda298034",
  "notes": {
   "he": [
-   "ארון, אלבום מדבקות, החבורה והדוכן",
-   "הדרך של היום: שלושה עולמות בריצה אחת",
-   "תיבת פרס, רוח השיא, ואפשר לפנות בנגיעה בצד"
+   "מסלולים הוגנים יותר, עם מקום סביב כל מכשול",
+   "צבעים חדשים לקניון, לפסגה ולעיר",
+   "רקעי הארון צובעים גם את ההרים והחול"
   ],
   "en": [
-   "Closet, sticker album, the gang and the stall",
-   "Trail of the day: three worlds in one run",
-   "A reward chest, your record wind, and turning with a tap"
+   "Fairer trails, with room around every obstacle",
+   "New colours for the canyon, the peak and the city",
+   "Closet skies now colour the sand and mountains too"
   ],
   "ar": [
-   "الخزانة وألبوم الملصقات والفريق والدكّان",
-   "درب اليوم: ثلاثة عوالم في تزلج واحد",
-   "صندوق جائزة وريح رقمك القياسي والانعطاف بلمسة"
+   "مسارات أكثر إنصافًا، مع مساحة حول كل عائق",
+   "ألوان جديدة للوادي والقمة والمدينة",
+   "سماء الخزانة تلوّن الآن الرمال والجبال أيضًا"
   ],
   "ru": [
-   "Гардероб, альбом наклеек, команда и лавка",
-   "Тропа дня: три мира за один заезд",
-   "Сундук с призом, ветер рекорда и повороты касанием"
+   "Трассы честнее: вокруг каждого препятствия есть место",
+   "Новые цвета каньона, вершины и города",
+   "Небо из гардероба теперь красит песок и горы"
   ]
  }
 }
